@@ -15,6 +15,7 @@ Based in Germany.
 **Projects**
 
 - **[bkstreaming.site](https://bkstreaming.site)** — movie streaming site built around link aggregators
+- **[rustmc-eight.vercel.app](rustmc-eight.vercel.app)** — A minecraft client written in rust that only takes up 12 mb of space.
 
 **Stack**
 
